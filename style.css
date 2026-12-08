@@ -1,0 +1,1287 @@
+
+/* ================================
+   BASIC SETTINGS
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --pink: #f8b9d0;
+    --dark-pink: #d95791;
+    --deep-pink: #b83f79;
+    --cream: #fff8ed;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+    font-family: 'Comfortaa', sans-serif;
+
+    background:
+        radial-gradient(circle at 20% 20%, #ffe5ef 0, transparent 35%),
+        radial-gradient(circle at 80% 80%, #f6c4dc 0, transparent 35%),
+        linear-gradient(135deg, #ffe0eb, #f8bfd7, #fce3ed);
+
+    color: #873d63;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.experience {
+    min-height: 100vh;
+    position: relative;
+    z-index: 1;
+}
+
+
+/* ================================
+   SCENES
+================================ */
+
+.scene {
+    min-height: 100vh;
+    width: 100%;
+
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 35px 18px;
+
+    position: relative;
+    animation: sceneEnter 0.8s ease both;
+}
+
+.scene.active {
+    display: flex;
+}
+
+@keyframes sceneEnter {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* ================================
+   FLOATING BACKGROUND HEARTS
+================================ */
+
+.background-hearts {
+    position: fixed;
+    inset: 0;
+
+    pointer-events: none;
+    overflow: hidden;
+
+    z-index: 0;
+}
+
+.float-heart {
+    position: absolute;
+    bottom: -40px;
+
+    color: rgba(215, 73, 139, 0.35);
+
+    animation: floatUp linear infinite;
+    user-select: none;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-115vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.scene-decoration {
+    font-size: 30px;
+    margin-bottom: 12px;
+    color: #d95791;
+}
+
+
+/* ================================
+   ORIGINAL CHIBI GIRL
+================================ */
+
+.girl {
+    width: 210px;
+    height: 260px;
+
+    position: relative;
+    margin: 5px 0 15px;
+
+    animation: girlBounce 2s ease-in-out infinite;
+}
+
+@keyframes girlBounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+
+/* BACK HAIR */
+
+.hair-back {
+    position: absolute;
+
+    width: 150px;
+    height: 180px;
+
+    left: 30px;
+    top: 20px;
+
+    border-radius: 48% 48% 42% 42%;
+
+    background: #211923;
+
+    z-index: 1;
+
+    box-shadow:
+        -15px 35px 0 -4px #211923,
+        15px 35px 0 -4px #211923;
+}
+
+
+/* HEAD */
+
+.head {
+    position: absolute;
+
+    width: 125px;
+    height: 125px;
+
+    left: 42px;
+    top: 22px;
+
+    border-radius: 48% 48% 45% 45%;
+
+    background: #ffe0c9;
+
+    z-index: 2;
+
+    border: 2px solid #e9a88d;
+}
+
+
+/* FRONT HAIR */
+
+.hair-top {
+    position: absolute;
+
+    top: -7px;
+    left: -2px;
+
+    width: 128px;
+    height: 55px;
+
+    border-radius: 55% 55% 35% 25%;
+
+    background: #211923;
+
+    z-index: 3;
+
+    clip-path: polygon(
+        0 0,
+        100% 0,
+        94% 65%,
+        78% 90%,
+        66% 60%,
+        50% 88%,
+        35% 60%,
+        20% 95%,
+        5% 65%
+    );
+}
+
+
+/* FACE */
+
+.face {
+    position: absolute;
+    inset: 0;
+    z-index: 4;
+}
+
+
+/* EYES */
+
+.eyes {
+    position: absolute;
+
+    top: 57px;
+    width: 100%;
+
+    display: flex;
+    justify-content: space-evenly;
+
+    font-size: 18px;
+    color: #382333;
+}
+
+
+/* CHEEKS */
+
+.cheeks {
+    position: absolute;
+
+    top: 77px;
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+
+    padding: 0 13px;
+}
+
+.cheeks span {
+    width: 20px;
+    height: 10px;
+
+    border-radius: 50%;
+
+    background: #f58ca4;
+    opacity: 0.8;
+}
+
+
+/* MOUTH */
+
+.mouth {
+    position: absolute;
+
+    top: 79px;
+    width: 100%;
+
+    font-size: 20px;
+    color: #b65a6d;
+}
+
+
+/* HAIR BOWS */
+
+.bow {
+    position: absolute;
+    z-index: 6;
+
+    font-size: 25px;
+    top: 0;
+}
+
+.bow-left {
+    left: -8px;
+}
+
+.bow-right {
+    right: -10px;
+}
+
+
+/* BODY */
+
+.body {
+    position: absolute;
+
+    width: 120px;
+    height: 100px;
+
+    left: 45px;
+    top: 140px;
+
+    z-index: 2;
+}
+
+
+/* PINK FROCK */
+
+.dress {
+    position: absolute;
+
+    left: 10px;
+    top: 0;
+
+    width: 100px;
+    height: 95px;
+
+    background: linear-gradient(140deg, #f58bb7, #e85e9a);
+
+    clip-path: polygon(
+        30% 0,
+        70% 0,
+        100% 100%,
+        0 100%
+    );
+
+    border-radius: 15px;
+
+    filter: drop-shadow(
+        0 5px 3px rgba(150, 48, 91, 0.2)
+    );
+}
+
+
+/* HANDS */
+
+.arm {
+    position: absolute;
+
+    top: 14px;
+
+    width: 18px;
+    height: 68px;
+
+    border-radius: 20px;
+
+    background: #ffe0c9;
+
+    transform-origin: top center;
+
+    z-index: -1;
+}
+
+.arm-left {
+    left: 5px;
+    transform: rotate(45deg);
+}
+
+.arm-right {
+    right: 5px;
+    transform: rotate(-45deg);
+}
+
+
+/* LEGS */
+
+.legs {
+    position: absolute;
+
+    top: 225px;
+    left: 72px;
+
+    display: flex;
+    gap: 15px;
+
+    z-index: 1;
+}
+
+.legs span {
+    width: 17px;
+    height: 32px;
+
+    border-radius: 10px;
+
+    background: #ffe0c9;
+}
+
+
+/* ================================
+   SMALLER CHIBI GIRL
+================================ */
+
+.girl-small {
+    position: relative;
+
+    width: 175px;
+    height: 220px;
+
+    transform: scale(0.85);
+    transform-origin: bottom center;
+}
+
+.girl-small .hair-back {
+    width: 135px;
+    height: 160px;
+
+    left: 20px;
+    top: 15px;
+}
+
+.girl-small .head {
+    left: 25px;
+    top: 18px;
+
+    width: 125px;
+    height: 125px;
+}
+
+.girl-small .body {
+    left: 28px;
+    top: 136px;
+}
+
+.girl-small .hair-top {
+    width: 128px;
+}
+
+
+/* ================================
+   TEXT STYLING
+================================ */
+
+.welcome-title,
+.birthday-title,
+.scene-title {
+    font-family: 'Dancing Script', cursive;
+
+    font-size: clamp(35px, 7vw, 54px);
+
+    color: #c34380;
+
+    margin: 12px 0;
+
+    text-shadow: 0 3px 10px rgba(255, 255, 255, 0.6);
+}
+
+.birthday-title {
+    font-size: clamp(36px, 7vw, 58px);
+}
+
+.subtitle {
+    font-size: clamp(14px, 3vw, 18px);
+
+    line-height: 1.7;
+    margin: 7px 0;
+}
+
+.small-note {
+    font-size: 13px;
+
+    margin: 7px 0 18px;
+
+    color: #a45c7c;
+}
+
+
+/* ================================
+   BUTTONS
+================================ */
+
+.button-group {
+    display: flex;
+
+    gap: 15px;
+
+    justify-content: center;
+    flex-wrap: wrap;
+
+    margin-top: 20px;
+}
+
+.primary-btn,
+.secondary-btn {
+    border: none;
+    border-radius: 30px;
+
+    padding: 13px 28px;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    transition: 0.25s;
+
+    box-shadow: 0 6px 15px rgba(175, 70, 119, 0.18);
+}
+
+.primary-btn {
+    background: linear-gradient(135deg, #e75e9b, #c84783);
+    color: white;
+}
+
+.secondary-btn {
+    background: #fff4f8;
+
+    color: #c34380;
+
+    border: 1px solid #f2a9c8;
+}
+
+.primary-btn:hover,
+.secondary-btn:hover {
+    transform: translateY(-4px) scale(1.04);
+}
+
+.primary-btn:active,
+.secondary-btn:active {
+    transform: scale(0.96);
+}
+
+
+/* ================================
+   IGNORE POPUPS
+================================ */
+
+.popup-area {
+    position: absolute;
+
+    width: min(90vw, 450px);
+    height: 210px;
+
+    bottom: 20px;
+
+    pointer-events: none;
+}
+
+.tease-popup {
+    position: absolute;
+
+    max-width: 220px;
+
+    padding: 10px 14px;
+
+    border-radius: 18px;
+
+    background: #fff9fc;
+
+    color: #b83f79;
+
+    border: 1px solid #f3b5d0;
+
+    box-shadow: 0 5px 20px rgba(180, 70, 120, 0.15);
+
+    font-size: 12px;
+    line-height: 1.5;
+
+    animation:
+        popupIn 0.3s ease,
+        popupOut 0.5s ease 2.7s forwards;
+}
+
+@keyframes popupIn {
+    from {
+        opacity: 0;
+        transform: scale(0.6);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes popupOut {
+    to {
+        opacity: 0;
+        transform: translateY(-15px) scale(0.8);
+    }
+}
+
+
+/* ================================
+   BIRTHDAY CAKE
+================================ */
+
+.cake-girl {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 5px;
+
+    min-height: 260px;
+}
+
+.cake {
+    position: relative;
+
+    width: 135px;
+    height: 125px;
+
+    margin-top: 70px;
+
+    animation: cakeBounce 1.5s ease-in-out infinite;
+}
+
+@keyframes cakeBounce {
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+.cake-bottom,
+.cake-middle,
+.cake-top {
+    position: absolute;
+
+    left: 0;
+
+    width: 130px;
+
+    border-radius: 13px;
+
+    background: #f5a6c7;
+
+    border: 2px solid #d86a9b;
+}
+
+.cake-bottom {
+    height: 45px;
+    bottom: 0;
+}
+
+.cake-middle {
+    height: 35px;
+    bottom: 39px;
+
+    width: 115px;
+    left: 7px;
+
+    background: #ffe3ee;
+}
+
+.cake-top {
+    height: 25px;
+    bottom: 69px;
+
+    width: 100px;
+    left: 15px;
+
+    background: #f9c2d9;
+}
+
+.cake-plate {
+    position: absolute;
+
+    bottom: -8px;
+    left: -9px;
+
+    width: 148px;
+    height: 12px;
+
+    background: #fff2f7;
+
+    border-radius: 50%;
+
+    border: 2px solid #d86a9b;
+}
+
+.candle {
+    position: absolute;
+
+    z-index: 2;
+
+    width: 9px;
+    height: 30px;
+
+    background: #fff;
+
+    left: 63px;
+    top: -28px;
+}
+
+.candle span {
+    position: absolute;
+
+    width: 13px;
+    height: 17px;
+
+    left: -2px;
+    top: -16px;
+
+    background: #ffb72e;
+
+    border-radius: 60% 40% 60% 40%;
+
+    animation: flicker 0.5s infinite alternate;
+}
+
+@keyframes flicker {
+    to {
+        transform: scale(0.8) rotate(10deg);
+    }
+}
+
+
+/* CONFETTI */
+
+.celebration {
+    position: absolute;
+
+    inset: 0;
+
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.confetti {
+    position: absolute;
+
+    top: -20px;
+
+    width: 9px;
+    height: 14px;
+
+    animation: confettiFall 3s linear infinite;
+}
+
+@keyframes confettiFall {
+    to {
+        transform: translateY(110vh) rotate(720deg);
+    }
+}
+
+
+/* ================================
+   GIFT BOX
+================================ */
+
+.girl-gift {
+    display: flex;
+
+    align-items: flex-end;
+    justify-content: center;
+
+    gap: 0;
+
+    min-height: 240px;
+}
+
+.gift-box {
+    width: 120px;
+    height: 115px;
+
+    position: relative;
+
+    margin-left: -10px;
+    margin-bottom: 35px;
+
+    animation: giftFloat 2s ease-in-out infinite;
+}
+
+@keyframes giftFloat {
+    50% {
+        transform: translateY(-9px) rotate(2deg);
+    }
+}
+
+.gift-body {
+    position: absolute;
+
+    bottom: 0;
+
+    width: 120px;
+    height: 85px;
+
+    background: #e96b9f;
+
+    border: 3px solid #c94d83;
+
+    border-radius: 8px;
+}
+
+.gift-lid {
+    position: absolute;
+
+    top: 15px;
+    left: -8px;
+
+    width: 136px;
+    height: 25px;
+
+    background: #f9a5c6;
+
+    border: 3px solid #c94d83;
+
+    border-radius: 6px;
+
+    z-index: 2;
+}
+
+.gift-ribbon {
+    position: absolute;
+
+    width: 20px;
+    height: 85px;
+
+    bottom: 0;
+    left: 50px;
+
+    background: #ffe5ef;
+
+    z-index: 3;
+}
+
+.gift-bow {
+    position: absolute;
+
+    top: -20px;
+    left: 37px;
+
+    font-size: 38px;
+
+    z-index: 4;
+}
+
+.gift-open {
+    animation: giftOpen 0.7s ease forwards;
+}
+
+@keyframes giftOpen {
+    to {
+        transform: translateY(-70px) rotate(-12deg);
+        opacity: 0;
+    }
+}
+
+
+/* ================================
+   POLAROID PHOTO
+================================ */
+
+.polaroid {
+    background: #fffdf9;
+
+    padding: 14px 14px 24px;
+
+    width: min(380px, 85vw);
+
+    box-shadow: 0 12px 35px rgba(126, 52, 86, 0.2);
+
+    transform: rotate(-4deg) scale(0.7);
+
+    opacity: 0;
+
+    animation: photoAppear 1s ease forwards;
+
+    border-radius: 4px;
+}
+
+@keyframes photoAppear {
+    to {
+        opacity: 1;
+        transform: rotate(2deg) scale(1);
+    }
+}
+
+.photo-frame {
+    width: 100%;
+
+    aspect-ratio: 1 / 1;
+
+    overflow: hidden;
+
+    background: #f6e4ec;
+}
+
+.photo-frame img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    display: block;
+}
+
+.photo-caption {
+    font-family: 'Dancing Script', cursive;
+
+    font-size: 27px;
+
+    margin-top: 10px;
+
+    color: #c34380;
+}
+
+.photo-subcaption {
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.photo-sparkles {
+    font-size: 24px;
+
+    color: #d95791;
+
+    margin-bottom: 12px;
+
+    animation: sparkle 1.5s infinite alternate;
+}
+
+@keyframes sparkle {
+    to {
+        transform: scale(1.1);
+        opacity: 0.6;
+    }
+}
+
+
+/* ================================
+   LETTER INVITATION
+================================ */
+
+.girl-letter {
+    display: flex;
+
+    align-items: flex-end;
+    justify-content: center;
+
+    min-height: 230px;
+}
+
+.mini-letter {
+    font-size: 52px;
+
+    margin-left: -20px;
+
+    animation: giftFloat 2s infinite;
+}
+
+
+/* ================================
+   VINTAGE ENVELOPE
+================================ */
+
+.envelope {
+    width: 260px;
+    height: 170px;
+
+    position: relative;
+
+    background: #f4c9d8;
+
+    border: 2px solid #d79aaf;
+
+    border-radius: 8px;
+
+    box-shadow: 0 12px 25px rgba(130, 60, 80, 0.17);
+
+    cursor: pointer;
+
+    transition: 0.8s;
+}
+
+.envelope-flap {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 0;
+    height: 0;
+
+    border-left: 128px solid transparent;
+    border-right: 128px solid transparent;
+    border-top: 95px solid #e9aebe;
+
+    z-index: 2;
+}
+
+.wax-seal {
+    position: absolute;
+
+    z-index: 3;
+
+    top: 70px;
+    left: 109px;
+
+    background: #a8415d;
+
+    color: #ffe9dd;
+
+    width: 40px;
+    height: 40px;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 50%;
+
+    font-size: 20px;
+
+    box-shadow: 0 3px 7px rgba(90, 30, 50, 0.25);
+}
+
+.envelope-label {
+    position: absolute;
+
+    bottom: 20px;
+
+    width: 100%;
+
+    font-family: 'Dancing Script', cursive;
+
+    font-size: 23px;
+
+    color: #8e435a;
+}
+
+.envelope.opened {
+    transform: translateY(50px);
+    opacity: 0;
+    pointer-events: none;
+}
+
+
+/* ================================
+   LETTER PAPER
+================================ */
+
+.letter-paper {
+    display: none;
+
+    position: relative;
+
+    width: min(90vw, 600px);
+
+    min-height: 400px;
+    max-height: 78vh;
+
+    overflow-y: auto;
+
+    padding: 40px 35px;
+
+    margin-top: 15px;
+
+    text-align: left;
+
+    background:
+        radial-gradient(
+            circle at 0 0,
+            rgba(225, 169, 164, 0.16),
+            transparent 25%
+        ),
+        radial-gradient(
+            circle at 100% 100%,
+            rgba(225, 169, 164, 0.18),
+            transparent 25%
+        ),
+        #fff6e9;
+
+    border: 1px solid #dcbca5;
+
+    box-shadow: 0 15px 40px rgba(110, 62, 64, 0.2);
+
+    color: #684c49;
+
+    border-radius: 4px;
+}
+
+.letter-paper.visible {
+    display: block;
+    animation: paperAppear 0.9s ease both;
+}
+
+@keyframes paperAppear {
+    from {
+        opacity: 0;
+        transform: translateY(35px) scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.letter-paper h2 {
+    font-family: 'Kalam', cursive;
+
+    font-size: 25px;
+
+    margin-bottom: 22px;
+
+    text-align: center;
+
+    color: #a14e64;
+}
+
+.letter-content {
+    font-family: 'Kalam', cursive;
+
+    font-size: 18px;
+
+    line-height: 1.9;
+
+    white-space: pre-wrap;
+
+    overflow-wrap: anywhere;
+
+    color: #684c49;
+}
+
+.letter-signature {
+    display: block;
+
+    font-family: 'Kalam', cursive;
+
+    font-size: 20px;
+
+    text-align: right;
+
+    margin-top: 20px;
+
+    color: #a14e64;
+}
+
+
+/* LETTER FLOWERS */
+
+.flower {
+    position: absolute;
+
+    color: #d58b9e;
+
+    opacity: 0.7;
+
+    font-size: 26px;
+
+    pointer-events: none;
+}
+
+.flower-one {
+    top: 10px;
+    left: 12px;
+}
+
+.flower-two {
+    top: 10px;
+    right: 12px;
+}
+
+.flower-three {
+    bottom: 10px;
+    left: 12px;
+}
+
+.flower-four {
+    bottom: 10px;
+    right: 12px;
+}
+
+
+/* CLOSE LETTER BUTTON */
+
+.close-letter-btn {
+    display: block;
+
+    margin: 28px auto 5px;
+
+    font-size: 13px;
+
+    padding: 12px 24px;
+}
+
+
+/* ================================
+   GOODBYE SCENE
+================================ */
+
+.waving {
+    animation: girlBounce 1.5s infinite;
+}
+
+.goodbye-love {
+    font-family: 'Dancing Script', cursive;
+
+    font-size: 40px;
+
+    color: #c34380;
+
+    margin: 15px 0;
+}
+
+.final-hearts {
+    font-size: 35px;
+
+    letter-spacing: 10px;
+
+    color: #d95791;
+
+    animation: sparkle 1s infinite alternate;
+}
+
+
+/* ================================
+   MOBILE RESPONSIVENESS
+================================ */
+
+@media (max-width: 600px) {
+
+    .scene {
+        padding: 25px 14px;
+    }
+
+    .girl {
+        transform: scale(0.9);
+        margin-bottom: 0;
+    }
+
+    .cake-girl,
+    .girl-gift {
+        transform: scale(0.85);
+    }
+
+    .letter-paper {
+        width: 94vw;
+        padding: 32px 23px;
+        max-height: 80vh;
+    }
+
+    .letter-paper h2 {
+        font-size: 22px;
+    }
+
+    .letter-content {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+    .popup-area {
+        bottom: 5px;
+    }
+
+    .polaroid {
+        width: min(340px, 85vw);
+    }
+
+    .goodbye-love {
+        font-size: 34px;
+    }
+}
+
+
+/* ================================
+   REDUCED MOTION ACCESSIBILITY
+================================ */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+    }
+}
+/* Make "I'm the gift!" text bigger */
+.photo-subcaption {
+    font-size: 19px;
+    font-weight: 700;
+    color: #c34380;
+    margin-top: 8px;
+}

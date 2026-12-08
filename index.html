@@ -1,0 +1,351 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Bubuu ♥</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;600;700&family=Dancing+Script:wght@500;600;700&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="background-hearts" id="backgroundHearts"></div>
+
+    <main class="experience">
+
+        <!-- WELCOME SCENE -->
+        <section class="scene active" id="welcomeScene">
+
+            <div class="scene-decoration">♡ ✧ ♡</div>
+
+            <div class="girl" id="welcomeGirl">
+                <div class="hair-back"></div>
+
+                <div class="head">
+                    <div class="hair-top"></div>
+                    <div class="bow bow-left">🎀</div>
+                    <div class="bow bow-right">🎀</div>
+
+                    <div class="face">
+                        <div class="eyes">
+                            <span>✦</span>
+                            <span>✦</span>
+                        </div>
+
+                        <div class="cheeks">
+                            <span></span>
+                            <span></span>
+                        </div>
+
+                        <div class="mouth">ᴗ</div>
+                    </div>
+                </div>
+
+                <div class="body">
+                    <div class="dress"></div>
+                    <div class="arm arm-left"></div>
+                    <div class="arm arm-right"></div>
+                </div>
+
+                <div class="legs">
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+
+            <h1 class="welcome-title">Hie Bubuuuu!! 💗</h1>
+            <p class="subtitle">Someone has a little surprise for youuu...</p>
+            <p class="small-note">Are you ready, birthday boy? 🥹</p>
+
+            <div class="button-group">
+                <button class="primary-btn" id="listenBtn">Listen 💗</button>
+                <button class="secondary-btn ignore-btn" id="welcomeIgnore">Ignore 🙄</button>
+            </div>
+
+            <div class="popup-area" id="welcomePopups"></div>
+
+        </section>
+
+
+        <!-- BIRTHDAY CAKE SCENE -->
+        <section class="scene" id="cakeScene">
+
+            <div class="celebration" id="celebration"></div>
+
+            <div class="cake-girl">
+
+                <div class="girl-small">
+                    <div class="hair-back"></div>
+
+                    <div class="head">
+                        <div class="hair-top"></div>
+
+                        <div class="face">
+                            <div class="eyes">
+                                <span>♥</span>
+                                <span>♥</span>
+                            </div>
+
+                            <div class="cheeks">
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                            <div class="mouth">ᴗ</div>
+                        </div>
+                    </div>
+
+                    <div class="body">
+                        <div class="dress"></div>
+                        <div class="arm arm-left"></div>
+                        <div class="arm arm-right"></div>
+                    </div>
+                </div>
+
+                <div class="cake">
+                    <div class="candle">
+                        <span></span>
+                    </div>
+
+                    <div class="cake-top"></div>
+                    <div class="cake-middle"></div>
+                    <div class="cake-bottom"></div>
+                    <div class="cake-plate"></div>
+                </div>
+
+            </div>
+
+            <h1 class="birthday-title">Happyyyy Birthdayyyyy!! 🎂</h1>
+            <p class="subtitle">Make a wish, my Bubuuuu! ✨</p>
+            <p class="small-note">Today is all about youuu! 💕</p>
+
+        </section>
+
+
+        <!-- GIFT SCENE -->
+        <section class="scene" id="giftScene">
+
+            <div class="girl-gift">
+
+                <div class="girl-small">
+                    <div class="hair-back"></div>
+
+                    <div class="head">
+                        <div class="hair-top"></div>
+
+                        <div class="face">
+                            <div class="eyes">
+                                <span>♥</span>
+                                <span>♥</span>
+                            </div>
+
+                            <div class="cheeks">
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                            <div class="mouth">ᴗ</div>
+                        </div>
+                    </div>
+
+                    <div class="body">
+                        <div class="dress"></div>
+                        <div class="arm arm-left"></div>
+                        <div class="arm arm-right"></div>
+                    </div>
+                </div>
+
+                <div class="gift-box" id="giftBox">
+                    <div class="gift-lid"></div>
+                    <div class="gift-body"></div>
+                    <div class="gift-ribbon"></div>
+                    <div class="gift-bow">🎀</div>
+                </div>
+
+            </div>
+
+            <h1 class="scene-title">A little gift for youuu! 🎁</h1>
+            <p class="subtitle">Do you wanna see what's inside the box?</p>
+
+            <button class="primary-btn" id="openGiftBtn">Open 🎀</button>
+
+        </section>
+
+
+        <!-- PHOTO REVEAL SCENE -->
+        <section class="scene" id="photoScene">
+
+            <div class="photo-sparkles">✧ ♡ ✧ ♡ ✧</div>
+
+            <div class="polaroid" id="polaroid">
+
+                <div class="photo-frame">
+                    <img src="images/my-photo.webp" alt="A special surprise">
+                </div>
+
+                <p class="photo-caption">Surpriseee!! 💗</p>
+                <p class="photo-subcaption">I'm the gift! Heheee 😝</p>
+
+            </div>
+
+            <h1 class="scene-title">Your favourite little surprise! 🥹</h1>
+            <p class="subtitle">Keep this smile forever, Bubuuuu.</p>
+
+            <button class="primary-btn" id="continueLetterBtn">
+                One more thing... 💌
+            </button>
+
+        </section>
+
+
+        <!-- LETTER INVITATION -->
+        <section class="scene" id="letterInviteScene">
+
+            <div class="girl-letter">
+
+                <div class="girl-small">
+                    <div class="hair-back"></div>
+
+                    <div class="head">
+                        <div class="hair-top"></div>
+
+                        <div class="face">
+                            <div class="eyes">
+                                <span>♥</span>
+                                <span>♥</span>
+                            </div>
+
+                            <div class="cheeks">
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                            <div class="mouth">ᴗ</div>
+                        </div>
+                    </div>
+
+                    <div class="body">
+                        <div class="dress"></div>
+                        <div class="arm arm-left"></div>
+                        <div class="arm arm-right"></div>
+                    </div>
+                </div>
+
+                <div class="mini-letter">💌</div>
+
+            </div>
+
+            <h1 class="scene-title">A letter for my Bubuuuu...</h1>
+            <p class="subtitle">I have something to tell you. Will you read it?</p>
+
+            <div class="button-group">
+                <button class="primary-btn" id="readBtn">Read 💌</button>
+                <button class="secondary-btn ignore-btn" id="letterIgnore">Ignore 🙄</button>
+            </div>
+
+            <div class="popup-area" id="letterPopups"></div>
+
+        </section>
+
+
+        <!-- VINTAGE LETTER SCENE -->
+        <section class="scene" id="letterScene">
+
+            <div class="envelope" id="envelope">
+                <div class="envelope-flap"></div>
+                <div class="wax-seal">♥</div>
+                <div class="envelope-label">To my Bubuuuu</div>
+            </div>
+
+            <article class="letter-paper" id="letterPaper">
+
+                <div class="flower flower-one">❀</div>
+                <div class="flower flower-two">❀</div>
+                <div class="flower flower-three">✿</div>
+                <div class="flower flower-four">✿</div>
+
+                <h2>My dearest Bubuuuu... 💗</h2>
+
+                <div class="letter-content" id="letterContent"></div>
+
+                <div class="letter-signature">Forever yours, ♡</div>
+
+                <button class="primary-btn close-letter-btn" id="closeLetterBtn" type="button">
+                    Close Letter 💗
+                </button>
+
+            </article>
+
+        </section>
+
+
+        <!-- GOODBYE SCENE -->
+        <section class="scene" id="goodbyeScene">
+
+            <div class="goodbye-girl">
+
+                <div class="girl-small waving">
+                    <div class="hair-back"></div>
+
+                    <div class="head">
+                        <div class="hair-top"></div>
+
+                        <div class="face">
+                            <div class="eyes">
+                                <span>♥</span>
+                                <span>♥</span>
+                            </div>
+
+                            <div class="cheeks">
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                            <div class="mouth">ᴗ</div>
+                        </div>
+                    </div>
+
+                    <div class="body">
+                        <div class="dress"></div>
+                        <div class="arm arm-left"></div>
+                        <div class="arm arm-right"></div>
+                    </div>
+                </div>
+
+            </div>
+
+            <h1 class="welcome-title">Bye Bubuuuu!! 🥹</h1>
+            <p class="subtitle">I hope I made your day a little more special.</p>
+            <h2 class="goodbye-love">I love youuuuu! ❤️</h2>
+            <p class="small-note">Why fear when Naimu is hereee! 😎</p>
+
+            <div class="final-hearts">♡ ♥ ♡ ♥ ♡</div>
+
+        </section>
+
+    </main>
+
+
+    <!-- BIRTHDAY AUDIO -->
+    <audio id="birthdayAudio" preload="auto">
+        <source src="audio/bubu-song.mpeg" type="audio/mpeg">
+    </audio>
+
+
+    <!-- ROMANTIC BACKGROUND MUSIC -->
+    <audio id="romanticAudio" preload="auto">
+        <source src="audio/romantic-music.mpeg" type="audio/mpeg">
+    </audio>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
